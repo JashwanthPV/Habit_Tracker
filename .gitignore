@@ -1,0 +1,7 @@
+target/
+data/
+node_modules/
+dist/
+.mvn/user-home/
+.idea/
+

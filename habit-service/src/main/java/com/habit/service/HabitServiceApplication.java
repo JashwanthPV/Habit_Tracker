@@ -1,0 +1,3 @@
+package com.habit.service;import com.habit.service.habit.*;import org.springframework.boot.*;import org.springframework.boot.autoconfigure.SpringBootApplication;import org.springframework.context.annotation.Bean;import java.util.*;
+@SpringBootApplication public class HabitServiceApplication{public static void main(String[]a){SpringApplication.run(HabitServiceApplication.class,a);}@Bean CommandLineRunner seed(HabitRepository r){return a->{if(r.count()==0)r.saveAll(List.of(new Habit("Morning workout","Move your body before the day begins","health","#78966c"),new Habit("Read 20 pages","Make space for a good story","learning","#b78362"),new Habit("Drink water","Keep the basics flowing","wellness","#6f91a8")));};}}
+

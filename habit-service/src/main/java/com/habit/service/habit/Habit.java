@@ -1,0 +1,3 @@
+package com.habit.service.habit;import jakarta.persistence.*;import jakarta.validation.constraints.*;
+@Entity public class Habit{@Id @GeneratedValue(strategy=GenerationType.IDENTITY)Long id;@NotBlank String name;String description;String category;String color;boolean active=true;protected Habit(){}public Habit(String n,String d,String c,String co){name=n;description=d;category=c;color=co;}public Long getId(){return id;}public String getName(){return name;}public String getDescription(){return description;}public String getCategory(){return category;}public String getColor(){return color;}public boolean isActive(){return active;}public void setActive(boolean v){active=v;}}
+

@@ -1,0 +1,3 @@
+package com.habit.service.habit;import org.springframework.web.bind.annotation.*;import org.springframework.http.*;import jakarta.validation.Valid;import java.util.*;
+@RestController @RequestMapping("/api/habits") @CrossOrigin(origins="http://localhost:5177") public class HabitController{final HabitRepository r;HabitController(HabitRepository r){this.r=r;}@GetMapping List<Habit> all(){return r.findAll();}@PostMapping @ResponseStatus(HttpStatus.CREATED)Habit add(@Valid @RequestBody Habit h){return r.save(h);}@DeleteMapping("/{id}")@ResponseStatus(HttpStatus.NO_CONTENT)void delete(@PathVariable Long id){r.deleteById(id);}}
+
