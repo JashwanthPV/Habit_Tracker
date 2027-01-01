@@ -1,4 +1,4 @@
-# Daymark — Day 5 Habit Tracker
+# Daymark — Habit Tracker
 
 A habit tracker built with React and Spring Boot microservices.
 
